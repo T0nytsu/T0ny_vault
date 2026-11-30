@@ -15,8 +15,10 @@ created: 2026-10-05
 | 方式  | 分數  |
 | --- | --- |
 | 出席  | 10% |
-|     |     |
-|     |     |
+| 作業＋小考 | 20% |
+| 期中考 | 35% |
+| 期末考 | 35% |
+
 ## 課程進度（115-1）
 
 > [!info] 課程資訊
@@ -40,7 +42,7 @@ created: 2026-10-05
 |  13  | 波動 Wave                                                                    | 11/30 (Mon.)     |            |
 |  14  | 溫度與熱 Temperature and heat                                                  | 12/7 (Mon.)      |            |
 |  15  | 熱力學 Thermodynamics                                                         | 12/14 (Mon.)     |            |
-|  16  | **期末考 Final exam**                                                         | **12/21 (Mon.)** | ⚠️         |
+|  16  | **期末考 Final exam**                                                         | **12/21 (Mon.)** | ⚠️ 範圍 : 考到 Ch15 Fluid Motion 結束 |
 
 ## Topic Tags
 
@@ -84,6 +86,8 @@ created: 2026-10-05
 - [[PHY1 Ch12 中文課本]]: EUP Ch. 12 Static Equilibrium, condensed Chinese translation
 - [[PHY1 Ch13 中文課本]]: EUP Ch. 13 Oscillatory Motion, condensed Chinese translation
 - [[PHY1 Ch14 中文課本]]: EUP Ch. 14 Wave Motion, condensed Chinese translation
+- [[PHY1 Ch15 中文課本]]: EUP Ch. 15 Fluid Motion, condensed Chinese translation
+- [[PHY1 Ch16 中文課本]]: EUP Ch. 16 Temperature and Heat, condensed Chinese translation
 
 ## Textbook
 - Ch01 18-32
