@@ -62,6 +62,9 @@ format: math-notes 2.3
 
 - [[CAL1 Quiz 01]], score 10/12
 - [[CAL1 Quiz 02]], score 12/12
+- [[CAL1 Quiz 03]], score 12/12
+- [[CAL1 Quiz 04]], score 11.5/12
+- [[CAL1 Quiz 05]], score 10/12
 - [[CAL1 Midterm 1]], score 97/100
 
 ## Homework
@@ -91,6 +94,7 @@ format: math-notes 2.3
 - [[CAL1 HW 4.5 Questions]] and [[CAL1 HW 4.5 Solutions]]
 - [[CAL1 HW 5.2 Questions]] and [[CAL1 HW 5.2 Solutions]]
 - [[CAL1 HW 5.3 Questions]] and [[CAL1 HW 5.3 Solutions]]
+- [[CAL1 HW 5.5 Questions]] and [[CAL1 HW 5.5 Solutions]]
 
 ## Summaries
 
