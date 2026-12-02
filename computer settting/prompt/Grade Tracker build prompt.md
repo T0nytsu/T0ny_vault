@@ -3,6 +3,7 @@
 
 5.34
 5.58
+
 6.27
 6.37
 # Build brief: Grade Tracker plugin for T0ny's Obsidian vault
