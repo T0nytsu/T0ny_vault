@@ -88,6 +88,7 @@ created: 2026-10-05
 - [[PHY1 Ch14 中文課本]]: EUP Ch. 14 Wave Motion, condensed Chinese translation
 - [[PHY1 Ch15 中文課本]]: EUP Ch. 15 Fluid Motion, condensed Chinese translation
 - [[PHY1 Ch16 中文課本]]: EUP Ch. 16 Temperature and Heat, condensed Chinese translation
+- [[PHY1 Ch17 中文課本]]: EUP Ch. 17 The Thermal Behavior of Matter, condensed Chinese translation
 
 ## Textbook
 - Ch01 18-32
