@@ -90,6 +90,24 @@ created: 2026-10-05
 - [[PHY1 Ch16 中文課本]]: EUP Ch. 16 Temperature and Heat, condensed Chinese translation
 - [[PHY1 Ch17 中文課本]]: EUP Ch. 17 The Thermal Behavior of Matter, condensed Chinese translation
 
+## Assigned Exercises
+
+Problems the teacher marked for the class, Wolfson, *Essential University Physics* (EUP):
+- **Chapter 2**: 12, 19, 21, 24, 29, 34, 36, 37, 50, 53, 63, 67, 75, 78, 95
+- **Chapter 3**: 14, 16, 17, 19, 21, 23, 27, 31, 35, 37, 39, 55, 63, 64, 66, 72, 77, 83
+- **Chapter 4**: 11, 13, 16, 24, 25, 27, 31, 33, 45, 51, 57, 58, 64
+- **Chapter 5**: 12, 14, 18, 21, 25, 27, 42, 43, 47, 53, 62
+- **Chapter 6**: 11, 12, 16, 18, 20, 21, 23, 25, 29, 33, 49, 51, 54, 59, 85
+- **Chapter 7**: 9, 12, 14, 17, 19, 23, 25, 26, 37, 42, 49, 50
+- **Chapter 8**: 11, 15, 18, 20, 26, 27, 28, 48, 53, 63
+- **Chapter 9**: 11, 13, 16, 18, 20, 23, 25, 26, 29, 30, 32
+- **Chapter 10**: 15, 17, 19, 21, 23, 25, 28, 30, 32, 34, 50, 51, 61, 62
+- **Chapter 11**: 15, 16, 21, 23, 25, 26, 39, 44, 55, 60
+- **Chapter 12**: 10, 15, 19, 20, 21, 32, 35, 44, 49, 58, 64
+- **Chapter 13**: 12, 13, 16, 19, 21, 22, 24, 27, 29, 31, 40, 43, 50, 59, 69
+- **Chapter 14**: 12, 14, 17, 20, 21, 23, 25, 27, 29, 32, 35, 39, 41, 55, 68, 75
+- **Chapter 15**: 12, 13, 15, 17, 21, 23, 25, 27, 29, 31, 45, 51, 56, 58
+
 ## Textbook
 - Ch01 18-32
 - Ch02 33- 50
