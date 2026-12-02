@@ -56,6 +56,7 @@ created: 2026-10-05
 | `momentum` | Center of mass, momentum, impulse, collisions (EUP Ch. 9) |
 | `rotation` | Angular velocity and acceleration, torque, rotational inertia, rotational energy, rolling (EUP Ch. 10); rotational vectors, cross product, angular momentum and its conservation, precession (EUP Ch. 11) |
 | `equilibrium` | Conditions for static equilibrium, center of gravity, stable and unstable equilibrium from potential energy (EUP Ch. 12) |
+| `oscillations` | Simple harmonic motion, mass–spring systems, torsional oscillators and pendulums, energy in SHM, damped and driven oscillations, resonance (EUP Ch. 13) |
 
 ## Homework
 
@@ -71,6 +72,7 @@ created: 2026-10-05
 - [[PHY1 HW Ch10 Questions]] and [[PHY1 HW Ch10 Solutions]]: EUP Ch. 10 Rotational Motion
 - [[PHY1 HW Ch11 Questions]] and [[PHY1 HW Ch11 Solutions]]: EUP Ch. 11 Rotational Vectors and Angular Momentum
 - [[PHY1 HW Ch12 Questions]] and [[PHY1 HW Ch12 Solutions]]: EUP Ch. 12 Static Equilibrium
+- [[PHY1 HW Ch13 Questions]] and [[PHY1 HW Ch13 Solutions]]: EUP Ch. 13 Oscillatory Motion
 
 ## Summaries
 
