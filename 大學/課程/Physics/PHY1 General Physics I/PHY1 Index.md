@@ -54,6 +54,7 @@ created: 2026-10-05
 | `energy` | Work, kinetic energy, power (EUP Ch. 6); potential energy, conservation of mechanical energy, friction and internal energy, potential-energy curves (EUP Ch. 7) |
 | `gravitation` | Universal gravitation, circular orbits, gravitational potential energy, escape speed, gravitational field (EUP Ch. 8) |
 | `momentum` | Center of mass, momentum, impulse, collisions (EUP Ch. 9) |
+| `rotation` | Angular velocity and acceleration, torque, rotational inertia, rotational energy, rolling (EUP Ch. 10) |
 
 ## Homework
 
@@ -66,6 +67,7 @@ created: 2026-10-05
 - [[PHY1 HW Ch07 Questions]] and [[PHY1 HW Ch07 Solutions]]: EUP Ch. 7 Conservation of Energy
 - [[PHY1 HW Ch08 Questions]] and [[PHY1 HW Ch08 Solutions]]: EUP Ch. 8 Gravity
 - [[PHY1 HW Ch09 Questions]] and [[PHY1 HW Ch09 Solutions]]: EUP Ch. 9 Systems of Particles
+- [[PHY1 HW Ch10 Questions]] and [[PHY1 HW Ch10 Solutions]]: EUP Ch. 10 Rotational Motion
 
 ## Summaries
 
