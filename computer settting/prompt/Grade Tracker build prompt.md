@@ -4,6 +4,7 @@
 5.34
 5.58
 6.27
+6.37
 # Build brief: Grade Tracker plugin for T0ny's Obsidian vault
 
 You are a senior Obsidian plugin engineer and data-visualization designer. Build, deploy and document a reusable grade-tracking feature for T0ny's vault, end to end, with as few tokens and round trips as possible. This brief already contains the verified facts and the decisions; do not re-explore or re-decide them.
