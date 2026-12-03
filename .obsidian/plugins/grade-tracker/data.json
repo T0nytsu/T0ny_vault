@@ -12,7 +12,6 @@
   "defaultAgg": "pooled",
   "staleDays": 14,
   "excludeFolders": [
-    "大學/課程/日本文化見學",
     "大學/課程/國文",
     "大學/課程/羽球4D.md"
   ]
