@@ -53,6 +53,7 @@ format: "math-notes 2.3"
 | `matrix-inverse` | Inverses and elementary matrices |
 | `linear-systems` | Linear systems and row reduction |
 | `determinants` | Determinants, the cross product, areas and volumes |
+| `vector-spaces` | Vector spaces, spans, and subspaces |
 
 ## Lectures
 
@@ -85,6 +86,7 @@ format: "math-notes 2.3"
 - [[LA1 HW 1.4 1.5 Questions]] and [[LA1 HW 1.4 1.5 Solutions]]
 - [[LA1 HW 1.4 Questions]] and [[LA1 HW 1.4 Solutions]]
 - [[LA1 HW 1.5 Questions]] and [[LA1 HW 1.5 Solutions]]
+- [[LA1 HW 3.1 3.2 Questions]] and [[LA1 HW 3.1 3.2 Solutions]]
 - [[LA1 HW 4.1 10.2 Questions]] and [[LA1 HW 4.1 10.2 Solutions]]
 - [[LA1 HW 4.1 4.2 Questions]] and [[LA1 HW 4.1 4.2 Solutions]]
 - [[LA1 HW 4.2 Questions]] and [[LA1 HW 4.2 Solutions]]
@@ -107,6 +109,8 @@ Fraleigh & Beauregard, _Linear Algebra_ :
 - **section 10.2**: 4, 5, 6, 7
 - **section 4.2**（第三批）: 21, 26, 29, 30, 31, 32, 33（與 FIS 4.2 第二批同一份作業，見 LA1 HW 4.2(2)）
 - **section 4.3**: 17, 21, 22, 28, 35, 37, 38, 39（與 FIS 4.3 同一份作業，見 LA1 HW 4.3）
+- **section 3.1**: 3, 7, 9, 10, 18, 19, 20, 21, 22, 24（與 FB 3.2 同一份作業，見 LA1 HW 3.1 3.2）
+- **section 3.2**: 7, 8, 9
 
 Friedberg, Insel & Spence, _Linear Algebra_ :
 - **section 4.1**: 5, 6, 8
@@ -155,3 +159,4 @@ Friedberg, Insel & Spence, _Linear Algebra_ :
 - [[Transpose]]
 - [[Triangular Matrix]]
 - [[Unit Vector]]
+- [[Vector Space]]
