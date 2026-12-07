@@ -73,6 +73,8 @@ format: math-notes 2.3
 | `integrals`  | Riemann sums, the definite integral and its properties, indefinite integrals and the Net Change Theorem |
 | `volumes`    | Volumes of solids: cross-sectional areas, solids of revolution by disks, washers, and cylindrical shells |
 | `inverse-functions` | One-to-one functions, inverse functions and their graphs, and the derivative of an inverse function |
+| `logarithms` | The natural logarithm defined as an integral, the laws of logarithms, its limits and graph, logarithmic differentiation, and integrals that give $\ln$ |
+| `exponentials` | The natural exponential function $e^x$ as the inverse of $\ln$: exponential equations and inequalities, limits, derivatives and integrals of $e^x$ |
 
 ## Quizzes and Exams
 
@@ -112,6 +114,8 @@ format: math-notes 2.3
 - [[CAL1 HW 5.3 Questions]] and [[CAL1 HW 5.3 Solutions]]
 - [[CAL1 HW 5.5 Questions]] and [[CAL1 HW 5.5 Solutions]]
 - [[CAL1 HW 6.1 Questions]] and [[CAL1 HW 6.1 Solutions]]
+- [[CAL1 HW 6.2 Questions]] and [[CAL1 HW 6.2 Solutions]]
+- [[CAL1 HW 6.3 Questions]] and [[CAL1 HW 6.3 Solutions]]
 
 ## Summaries
 
