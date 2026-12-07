@@ -17,16 +17,31 @@ format: math-notes 2.3
 
 ## 評分方式 (Grading Policy)
 
-| 項目                       | 比重  | 備註                    |
-| ------------------------ | --- | --------------------- |
-| Homework and Quiz（作業、小考） | 30% | 由 TA 負責安排             |
-| Midterm 1（期中考 1）         | 20% | 1.5 - 2.2             |
-| Midterm 2（期中考 2）         | 20% | 2.3-2.9, 3.1-3.5, 3.7 |
-| Final（期末考）               | 30% |                       |
-| Bonus（紅利）                | 10% | 課堂表現：提問與回答問題          |
+| 項目 | 比重 | 來源 | 備註 |
+| --- | --- | --- | --- |
+| Quiz（小考） | 16% | `quiz best5 of7 full10` | 由 TA 負責安排；7 次取最高 5 次，每次 10 分即滿分 |
+| Homework（作業） | 14% | `manual` | 由 TA 負責安排 |
+| Midterm 1（期中考 1） | 20% | `exam: Midterm 1` | 1.5 - 2.2 |
+| Midterm 2（期中考 2） | 20% | `exam: Midterm 2` | 2.3-2.9, 3.1-3.5, 3.7 |
+| Final（期末考） | 30% | `exam: Final` |  |
+| Bonus（紅利） | 10% | `bonus` | 課堂表現：提問與回答問題 |
 
 - 每次考試日期會**提前兩週公告**。
 - 成績上限 100%：若含紅利成績超過 100，最後成績仍以 100 分計。
+- 原本的「Homework and Quiz（作業、小考）30%」拆成小考 16%＋作業 14%（T0ny，2026-12-02）。
+
+## 成績
+
+```grades
+```
+
+## 成績紀錄
+
+| 項目 | 名稱 | 分數 | 狀態 | 日期 | 備註 |
+| --- | --- | --- | --- | --- | --- |
+| Midterm 2（期中考 2） | Midterm 2 | 77/100 | 確定 |  |  |
+| Homework（作業） | 作業 | 100% | 預估 | 2026-12-02 |  |
+| Bonus（紅利） | EMI問卷 | 1/10 | 確定 | 2026-12-03 |  |
 
 ## 課程內容 (Content)
 
@@ -57,11 +72,17 @@ format: math-notes 2.3
 | `exam-prep`  | Midterm 2 exam maps and exam notes (one per section)                                |
 | `integrals`  | Riemann sums, the definite integral and its properties, indefinite integrals and the Net Change Theorem |
 | `volumes`    | Volumes of solids: cross-sectional areas, solids of revolution by disks, washers, and cylindrical shells |
+| `inverse-functions` | One-to-one functions, inverse functions and their graphs, and the derivative of an inverse function |
+| `logarithms` | The natural logarithm defined as an integral, the laws of logarithms, its limits and graph, logarithmic differentiation, and integrals that give $\ln$ |
+| `exponentials` | The natural exponential function $e^x$ as the inverse of $\ln$: exponential equations and inequalities, limits, derivatives and integrals of $e^x$ |
 
 ## Quizzes and Exams
 
 - [[CAL1 Quiz 01]], score 10/12
 - [[CAL1 Quiz 02]], score 12/12
+- [[CAL1 Quiz 03]], score 12/12
+- [[CAL1 Quiz 04]], score 11.5/12
+- [[CAL1 Quiz 05]], score 10/12
 - [[CAL1 Midterm 1]], score 97/100
 
 ## Homework
@@ -91,6 +112,10 @@ format: math-notes 2.3
 - [[CAL1 HW 4.5 Questions]] and [[CAL1 HW 4.5 Solutions]]
 - [[CAL1 HW 5.2 Questions]] and [[CAL1 HW 5.2 Solutions]]
 - [[CAL1 HW 5.3 Questions]] and [[CAL1 HW 5.3 Solutions]]
+- [[CAL1 HW 5.5 Questions]] and [[CAL1 HW 5.5 Solutions]]
+- [[CAL1 HW 6.1 Questions]] and [[CAL1 HW 6.1 Solutions]]
+- [[CAL1 HW 6.2 Questions]] and [[CAL1 HW 6.2 Solutions]]
+- [[CAL1 HW 6.3 Questions]] and [[CAL1 HW 6.3 Solutions]]
 
 ## Summaries
 

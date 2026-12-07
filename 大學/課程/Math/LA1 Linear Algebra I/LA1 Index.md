@@ -13,11 +13,21 @@ format: "math-notes 2.3"
 
 ## 評分方式
 
-| 項目 | 比重 | 備註 |
-|------|------|------|
-| Midterm（期中考） | 40% | week 8 or 9 |
-| Final（期末考） | 40% | week 16 |
-| 平時小考 | 20% | 所有小考總得分 ÷ 所有小考滿分相加 |
+| 項目 | 比重 | 來源 | 備註 |
+|------|------|------|------|
+| Midterm（期中考） | 40% | `exam: Midterm 1` | week 8 or 9 |
+| Final（期末考） | 40% | `exam: Final` | week 16 |
+| 平時小考 | 20% | `quiz pooled` | 所有小考總得分 ÷ 所有小考滿分相加 |
+
+## 成績
+
+```grades
+```
+
+## 成績紀錄
+
+| 項目 | 名稱 | 分數 | 狀態 | 日期 | 備註 |
+| --- | --- | --- | --- | --- | --- |
 
 ## 課程大綱
 
@@ -43,6 +53,7 @@ format: "math-notes 2.3"
 | `matrix-inverse` | Inverses and elementary matrices |
 | `linear-systems` | Linear systems and row reduction |
 | `determinants` | Determinants, the cross product, areas and volumes |
+| `vector-spaces` | Vector spaces, spans, and subspaces |
 
 ## Lectures
 
@@ -57,6 +68,8 @@ format: "math-notes 2.3"
 - [[LA1 Quiz 04]], 2026-10-06, score 10/10
 - [[LA1 Quiz 05]], score 10/10
 - [[LA1 Quiz 06]], score 3/5
+- [[LA1 Quiz 07]], score 4/5
+- [[LA1 Quiz 08]], score 10/10
 - [[LA1 Midterm 1]], score 80/100
 
 ## Past Exams
@@ -73,6 +86,7 @@ format: "math-notes 2.3"
 - [[LA1 HW 1.4 1.5 Questions]] and [[LA1 HW 1.4 1.5 Solutions]]
 - [[LA1 HW 1.4 Questions]] and [[LA1 HW 1.4 Solutions]]
 - [[LA1 HW 1.5 Questions]] and [[LA1 HW 1.5 Solutions]]
+- [[LA1 HW 3.1 3.2 Questions]] and [[LA1 HW 3.1 3.2 Solutions]]
 - [[LA1 HW 4.1 10.2 Questions]] and [[LA1 HW 4.1 10.2 Solutions]]
 - [[LA1 HW 4.1 4.2 Questions]] and [[LA1 HW 4.1 4.2 Solutions]]
 - [[LA1 HW 4.2 Questions]] and [[LA1 HW 4.2 Solutions]]
@@ -95,6 +109,8 @@ Fraleigh & Beauregard, _Linear Algebra_ :
 - **section 10.2**: 4, 5, 6, 7
 - **section 4.2**（第三批）: 21, 26, 29, 30, 31, 32, 33（與 FIS 4.2 第二批同一份作業，見 LA1 HW 4.2(2)）
 - **section 4.3**: 17, 21, 22, 28, 35, 37, 38, 39（與 FIS 4.3 同一份作業，見 LA1 HW 4.3）
+- **section 3.1**: 3, 7, 9, 10, 18, 19, 20, 21, 22, 24（與 FB 3.2 同一份作業，見 LA1 HW 3.1 3.2）
+- **section 3.2**: 7, 8, 9
 
 Friedberg, Insel & Spence, _Linear Algebra_ :
 - **section 4.1**: 5, 6, 8
@@ -143,3 +159,4 @@ Friedberg, Insel & Spence, _Linear Algebra_ :
 - [[Transpose]]
 - [[Triangular Matrix]]
 - [[Unit Vector]]
+- [[Vector Space]]

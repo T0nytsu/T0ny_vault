@@ -1,0 +1,18 @@
+{
+  "semester": "115-1",
+  "pass": 60,
+  "cap": 100,
+  "decimals": 1,
+  "round": 0,
+  "goal": 90,
+  "gradingHeading": "評分方式",
+  "recordsHeading": "成績紀錄",
+  "quizTag": "quiz",
+  "examTag": "exam",
+  "defaultAgg": "pooled",
+  "staleDays": 14,
+  "excludeFolders": [
+    "大學/課程/國文",
+    "大學/課程/羽球4D.md"
+  ]
+}

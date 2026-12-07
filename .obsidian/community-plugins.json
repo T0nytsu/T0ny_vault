@@ -11,5 +11,7 @@
   "editor-width-slider",
   "obsidian-latex-suite",
   "obsidian-excalidraw-plugin",
-  "excalidraw-extras"
+  "excalidraw-extras",
+  "hot-reload",
+  "grade-tracker"
 ]

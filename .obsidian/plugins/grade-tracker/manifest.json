@@ -1,0 +1,9 @@
+{
+  "id": "grade-tracker",
+  "name": "Grade Tracker",
+  "version": "1.0.5",
+  "minAppVersion": "1.15.0",
+  "description": "成績追蹤：從課程索引讀配分、從小考／考試筆記收集成績，分開顯示確定與可能分數。",
+  "author": "T0ny",
+  "isDesktopOnly": false
+}

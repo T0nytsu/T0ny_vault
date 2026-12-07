@@ -518,6 +518,7 @@ $$
 > $$
 > $\omega_{0} = \sqrt{k/m}$ 是無阻尼的**自然頻率**（natural frequency），和驅動頻率 $\omega_{\mathrm{d}}$ 不同。
 
+https://claude.ai/share/d5355b74-5ce0-4a94-afb3-ae8bed575fb5
 圖 13.25 是三種阻尼常數下的**共振曲線**（resonance curves），也就是 (13.19) 對驅動頻率的圖。只要系統是欠阻尼的，曲線就在某個不為零的頻率有極大；阻尼弱時，極大值非常接近自然頻率。阻尼越弱，共振曲線的峰越尖。
 
 > [!definition] 共振
