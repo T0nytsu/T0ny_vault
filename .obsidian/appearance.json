@@ -1,4 +1,10 @@
 {
   "showRibbon": true,
-  "cssTheme": "Primary"
+  "cssTheme": "Primary",
+  "enabledCssSnippets": [
+    "math-chalk-yellow",
+    "math-callouts",
+    "canvas-colors-fix",
+    "primary-colored-highlights"
+  ]
 }
