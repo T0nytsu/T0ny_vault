@@ -2,9 +2,9 @@
   "showRibbon": true,
   "cssTheme": "Primary",
   "enabledCssSnippets": [
-    "canvas-colors-fix",
-    "math-callouts",
     "math-chalk-yellow",
+    "math-callouts",
+    "canvas-colors-fix",
     "primary-colored-highlights"
   ]
 }
