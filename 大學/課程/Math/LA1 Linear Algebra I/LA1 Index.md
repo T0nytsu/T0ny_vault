@@ -70,6 +70,7 @@ format: "math-notes 2.3"
 - [[LA1 Quiz 06]], score 3/5
 - [[LA1 Quiz 07]], score 4/5
 - [[LA1 Quiz 08]], score 10/10
+- [[LA1 Quiz 09]], score 5/5
 - [[LA1 Midterm 1]], score 80/100
 
 ## Past Exams
