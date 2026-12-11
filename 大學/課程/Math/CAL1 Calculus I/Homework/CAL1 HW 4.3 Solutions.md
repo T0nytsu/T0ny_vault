@@ -1,15 +1,22 @@
 ---
-course: [CAL1]
-semester: "115-1"
-chapter: ["4.3"]
-tags: [calculus, homework, solutions, integrals, derivatives]
+course:
+  - CAL1
+semester: 115-1
+chapter:
+  - "4.3"
+tags:
+  - calculus
+  - homework
+  - solutions
+  - integrals
+  - derivatives
 source:
-  - "Own solutions; computations checked with sympy"
-  - "Stewart, Calculus, §4.3, pp. 329-338, scanned PDF (the Fundamental Theorem of Calculus, Parts 1 and 2)"
+  - Own solutions; computations checked with sympy
+  - Stewart, Calculus, §4.3, pp. 329-338, scanned PDF (the Fundamental Theorem of Calculus, Parts 1 and 2)
 created: 2026-11-18
 questions: "[[CAL1 HW 4.3 Questions]]"
 up: "[[CAL1 Index]]"
-format: "math-notes 2.3"
+format: math-notes 2.3
 ---
 ## Answer Key
 
