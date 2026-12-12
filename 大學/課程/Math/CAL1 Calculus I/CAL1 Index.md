@@ -75,6 +75,7 @@ format: math-notes 2.3
 | `inverse-functions` | One-to-one functions, inverse functions and their graphs, and the derivative of an inverse function |
 | `logarithms` | The natural logarithm defined as an integral, the laws of logarithms, its limits and graph, logarithmic differentiation, and integrals that give $\ln$ |
 | `exponentials` | The natural exponential function $e^x$ as the inverse of $\ln$: exponential equations and inequalities, limits, derivatives and integrals of $e^x$ |
+| `integration-techniques` | Techniques of integration (Chapter 7): integration by parts and reduction formulas |
 
 ## Quizzes and Exams
 
@@ -106,6 +107,7 @@ format: math-notes 2.3
 - [[CAL1 HW 3.5 Questions]] and [[CAL1 HW 3.5 Solutions]]
 - [[CAL1 HW 3.7 Questions]] and [[CAL1 HW 3.7 Solutions]]
 - [[CAL1 HW 3.9 Questions]] and [[CAL1 HW 3.9 Solutions]]
+- [[CAL1 HW 4.1 Questions]] and [[CAL1 HW 4.1 Solutions]]
 - [[CAL1 HW 4.2 Questions]] and [[CAL1 HW 4.2 Solutions]]
 - [[CAL1 HW 4.3 Questions]] and [[CAL1 HW 4.3 Solutions]]
 - [[CAL1 HW 4.4 Questions]] and [[CAL1 HW 4.4 Solutions]]
@@ -116,6 +118,7 @@ format: math-notes 2.3
 - [[CAL1 HW 6.1 Questions]] and [[CAL1 HW 6.1 Solutions]]
 - [[CAL1 HW 6.2 Questions]] and [[CAL1 HW 6.2 Solutions]]
 - [[CAL1 HW 6.3 Questions]] and [[CAL1 HW 6.3 Solutions]]
+- [[CAL1 HW 7.1 Questions]] and [[CAL1 HW 7.1 Solutions]]
 
 ## Summaries
 
