@@ -120,6 +120,7 @@ format: "global 1.0"
 - [[PROG1 Deck 4 整理]]：W7 Deck 4 How Can a Program Repeat Work Without Repeating Code?
 - [[PROG1 Deck 5 整理]]：W8 Deck 5 How Can a Program Process and Interpret Text?
 - [[PROG1 Week 10 整理]]：W10 Functions（函式）
+- [[PROG1 Week 11 12 13 整理]]：W11–W13 List・Array・Set（含 CS231n 的 Containers 補充與 NumPy 選讀）
 
 ## 小考與考試
 
