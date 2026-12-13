@@ -11,6 +11,8 @@ solutions: "[[CAL1 HW 5.1 Solutions]]"
 up: "[[CAL1 Index]]"
 format: "math-notes 2.3"
 ---
+
+
 > [!info] Coverage
 > ST §5.1: 1, 3, 5, 7–9, 19, 21, 25, 27, 29, 31, 33, 35, 41, 52, 63, 67. These are the exercises assigned for Section 5.1. ST is Stewart, *Calculus*. Solutions: [[CAL1 HW 5.1 Solutions]].
 
