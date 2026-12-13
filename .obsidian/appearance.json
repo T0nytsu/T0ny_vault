@@ -3,9 +3,9 @@
   "theme": "moonstone",
   "showRibbon": true,
   "enabledCssSnippets": [
-    "canvas-colors-fix",
+    "primary-colored-highlights",
     "math-callouts",
     "math-chalk-yellow",
-    "primary-colored-highlights"
+    "canvas-colors-fix"
   ]
 }
