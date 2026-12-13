@@ -1,5 +1,11 @@
 {
   "cssTheme": "Primary",
   "theme": "moonstone",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "canvas-colors-fix",
+    "math-chalk-yellow",
+    "math-callouts",
+    "primary-colored-highlights"
+  ]
 }
