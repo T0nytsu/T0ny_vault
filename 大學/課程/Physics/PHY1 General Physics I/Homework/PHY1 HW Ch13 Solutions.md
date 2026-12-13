@@ -33,42 +33,42 @@ format: "physics-notes 1.1"
 
 ## 答案總表
 
-| 題目 | 答案 |
-| --- | --- |
-| [[PHY1 HW Ch13 Questions#EUP 13.12\|EUP 13.12]] | $2.27\ \mathrm{ms}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.13\|EUP 13.13]] | $1.15 \times 10^{-14}\ \mathrm{s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.16\|EUP 13.16]] | (a) $0.94\ \mathrm{Hz}$；(b) $1.1\ \mathrm{s}$；(c) $1.3\ \mathrm{m/s}$；(d) $1.2\ \mathrm{N}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.19\|EUP 13.19]] | (a) $17\ \mathrm{s^{-1}}$；(b) $0.37\ \mathrm{s}$；(c) $78\ \mathrm{m/s^2}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.40\|EUP 13.40]] | $1.7 \times 10^{3}\ \mathrm{N/m}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.43\|EUP 13.43]] | (a) $\pi\sqrt{m/k}$；(b) $v_{0}\sqrt{m/k}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.59\|EUP 13.59]] | $m\,d^{2}x/dt^{2} = -(k_{1} + k_{2})x$（證明） |
-| [[PHY1 HW Ch13 Questions#EUP 13.21\|EUP 13.21]] | $1.17\ \mathrm{s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.22\|EUP 13.22]] | $0.200\ \mathrm{N \cdot m/rad}$（薄球殼） |
-| [[PHY1 HW Ch13 Questions#EUP 13.50\|EUP 13.50]] | $R = \sqrt{2\kappa/k}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.24\|EUP 13.24]] | (a) $12.0\ \mathrm{Hz}$；(b) $75.4\ \mathrm{s^{-1}}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.27\|EUP 13.27]] | $1.6\ \mathrm{rad}$（$92^{\circ}$）；$2.3\ \mathrm{rad/s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.69\|EUP 13.69]] | $f = \dfrac{1}{2\pi}\sqrt{\dfrac{2a}{m}}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.29\|EUP 13.29]] | $0.16\ \mathrm{s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.31\|EUP 13.31]] | $22\ \mathrm{m/s}$（$78\ \mathrm{km/h}$） |
-| [[PHY1 HW Ch13 Questions#EUP 13.48\|EUP 13.48]] | $0.25\ \mathrm{s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.54\|EUP 13.54]] | 增加 $8.5\%$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.57\|EUP 13.57]] | (a) $8.8\ \mathrm{N/m}$；(b) $0.73\ \mathrm{kg}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.74\|EUP 13.74]] | $0.32$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.46\|EUP 13.46]] | (a) $2\pi\sqrt{L/g}$；(b) $2\pi\sqrt{2L/3g}$；(c) $2\pi\sqrt{2L/g}$；(d) 不振盪 |
-| [[PHY1 HW Ch13 Questions#EUP 13.82\|EUP 13.82]] | $3.7\ \mathrm{m/s^2}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.56\|EUP 13.56]] | $6.0 \times 10^{2}\ \mathrm{N}$，在最低點 |
-| [[PHY1 HW Ch13 Questions#EUP 13.41\|EUP 13.41]] | 單擺 $1.877\ \mathrm{s}$，物理擺 $1.880\ \mathrm{s}$；誤差 $0.15\%$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.68\|EUP 13.68]] | $1.6\ \mathrm{s}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.77\|EUP 13.77]] | 離圓心 $R/\sqrt{2}$；$T_{\min} = 2\pi\sqrt{\sqrt{2}R/g}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.51\|EUP 13.51]] | $9.5 \times 10^{2}\ \mathrm{kg}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.53\|EUP 13.53]] | (a) $A$；(b) $A\omega(\cos\omega t\,\hat{\imath} - \sin\omega t\,\hat{\jmath})$；(c) $A\omega$；(d) $\omega$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.62 and 13.63\|EUP 13.62 and 13.63]] | 62：證明；63：$\omega = \sqrt{2k/3M}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.64\|EUP 13.64]] | $T = 2\pi/\sqrt{2ga}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.76\|EUP 13.76]] | (b) $T = 2\pi\sqrt{R_{\mathrm{E}}/g_{0}}$；(c) $84\ \mathrm{min}$，和近地軌道週期相同 |
-| [[PHY1 HW Ch13 Questions#EUP 13.72\|EUP 13.72]] | (a) $f_{1} = \tfrac{1}{4}f_{2}$；(b) $a_{1} = \tfrac{1}{4}a_{2}$ |
-| [[PHY1 HW Ch13 Questions#EUP 13.30\|EUP 13.30]] | 共振時的振幅是高 10% 時的 $1.52$ 倍、低 10% 時的 $1.31$ 倍 |
-| [[PHY1 HW Ch13 Questions#EUP 13.86 to 13.89\|EUP 13.86 to 13.89]] | c, a, c, d |
-| [[PHY1 HW Ch13 Questions#EUP 13.79\|EUP 13.79]] | $U$ 對 $x^{2}$ 作圖；$f = 1.2\ \mathrm{Hz}$ |
+| 題目                                                                  | 答案                                                                                                        |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| [[PHY1 HW Ch13 Questions#EUP 13.12\|EUP 13.12]]                     | $2.27\ \mathrm{ms}$                                                                                       |
+| [[PHY1 HW Ch13 Questions#EUP 13.13\|EUP 13.13]]                     | $1.15 \times 10^{-14}\ \mathrm{s}$                                                                        |
+| [[PHY1 HW Ch13 Questions#EUP 13.16\|EUP 13.16]]                     | (a) $0.94\ \mathrm{Hz}$；(b) $1.1\ \mathrm{s}$；(c) $1.3\ \mathrm{m/s}$；(d) $1.2\ \mathrm{N}$               |
+| [[PHY1 HW Ch13 Questions#EUP 13.19\|EUP 13.19]]                     | (a) $17\ \mathrm{s^{-1}}$；(b) $0.37\ \mathrm{s}$；(c) $78\ \mathrm{m/s^2}$                                 |
+| [[PHY1 HW Ch13 Questions#EUP 13.40\|EUP 13.40]]                     | $1.7 \times 10^{3}\ \mathrm{N/m}$                                                                         |
+| [[PHY1 HW Ch13 Questions#EUP 13.43\|EUP 13.43]]                     | (a) $\pi\sqrt{m/k}$；(b) $v_{0}\sqrt{m/k}$                                                                 |
+| [[PHY1 HW Ch13 Questions#EUP 13.59\|EUP 13.59]]                     | $m\,d^{2}x/dt^{2} = -(k_{1} + k_{2})x$（證明）                                                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.21\|EUP 13.21]]                     | $1.17\ \mathrm{s}$                                                                                        |
+| [[PHY1 HW Ch13 Questions#EUP 13.22\|EUP 13.22]]                     | $0.200\ \mathrm{N \cdot m/rad}$（薄球殼）                                                                      |
+| [[PHY1 HW Ch13 Questions#EUP 13.50\|EUP 13.50]]                     | $R = \sqrt{2\kappa/k}$                                                                                    |
+| [[PHY1 HW Ch13 Questions#EUP 13.24\|EUP 13.24]]                     | (a) $12.0\ \mathrm{Hz}$；(b) $75.4\ \mathrm{s^{-1}}$                                                       |
+| [[PHY1 HW Ch13 Questions#EUP 13.27\|EUP 13.27]]                     | $1.6\ \mathrm{rad}$（$92^{\circ}$）；$2.3\ \mathrm{rad/s}$                                                   |
+| [[PHY1 HW Ch13 Questions#EUP 13.69\|EUP 13.69]]                     | $f = \dfrac{1}{2\pi}\sqrt{\dfrac{2a}{m}}$                                                                 |
+| [[PHY1 HW Ch13 Questions#EUP 13.29\|EUP 13.29]]                     | $0.16\ \mathrm{s}$                                                                                        |
+| [[PHY1 HW Ch13 Questions#EUP 13.31\|EUP 13.31]]                     | $22\ \mathrm{m/s}$（$78\ \mathrm{km/h}$）                                                                   |
+| [[PHY1 HW Ch13 Questions#EUP 13.48\|EUP 13.48]]                     | $0.25\ \mathrm{s}$                                                                                        |
+| [[PHY1 HW Ch13 Questions#EUP 13.54\|EUP 13.54]]                     | 增加 $8.5\%$                                                                                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.57\|EUP 13.57]]                     | (a) $8.8\ \mathrm{N/m}$；(b) $0.73\ \mathrm{kg}$                                                           |
+| [[PHY1 HW Ch13 Questions#EUP 13.74\|EUP 13.74]]                     | $0.32$                                                                                                    |
+| [[PHY1 HW Ch13 Questions#EUP 13.46\|EUP 13.46]]                     | (a) $2\pi\sqrt{L/g}$；(b) $2\pi\sqrt{2L/3g}$；(c) $2\pi\sqrt{2L/g}$；(d) 不振盪                                 |
+| [[PHY1 HW Ch13 Questions#EUP 13.82\|EUP 13.82]]                     | $3.7\ \mathrm{m/s^2}$                                                                                     |
+| [[PHY1 HW Ch13 Questions#EUP 13.56\|EUP 13.56]]                     | $6.0 \times 10^{2}\ \mathrm{N}$，在最低點                                                                      |
+| [[PHY1 HW Ch13 Questions#EUP 13.41\|EUP 13.41]]                     | 單擺 $1.877\ \mathrm{s}$，物理擺 $1.880\ \mathrm{s}$；誤差 $0.15\%$                                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.68\|EUP 13.68]]                     | $1.6\ \mathrm{s}$                                                                                         |
+| [[PHY1 HW Ch13 Questions#EUP 13.77\|EUP 13.77]]                     | 離圓心 $R/\sqrt{2}$；$T_{\min} = 2\pi\sqrt{\sqrt{2}R/g}$                                                      |
+| [[PHY1 HW Ch13 Questions#EUP 13.51\|EUP 13.51]]                     | $9.5 \times 10^{2}\ \mathrm{kg}$                                                                          |
+| [[PHY1 HW Ch13 Questions#EUP 13.53\|EUP 13.53]]                     | (a) $A$；(b) $A\omega(\cos\omega t\,\hat{\imath} - \sin\omega t\,\hat{\jmath})$；(c) $A\omega$；(d) $\omega$ |
+| [[PHY1 HW Ch13 Questions#EUP 13.62 and 13.63\|EUP 13.62 and 13.63]] | 62：證明；63：$\omega = \sqrt{2k/3M}$                                                                          |
+| [[PHY1 HW Ch13 Questions#EUP 13.64\|EUP 13.64]]                     | $T = 2\pi/\sqrt{2ga}$                                                                                     |
+| [[PHY1 HW Ch13 Questions#EUP 13.76\|EUP 13.76]]                     | (b) $T = 2\pi\sqrt{R_{\mathrm{E}}/g_{0}}$；(c) $84\ \mathrm{min}$，和近地軌道週期相同                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.72\|EUP 13.72]]                     | (a) $f_{1} = \tfrac{1}{4}f_{2}$；(b) $a_{1} = \tfrac{1}{4}a_{2}$                                           |
+| [[PHY1 HW Ch13 Questions#EUP 13.30\|EUP 13.30]]                     | 共振時的振幅是高 10% 時的 $1.52$ 倍、低 10% 時的 $1.31$ 倍                                                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.86 to 13.89\|EUP 13.86 to 13.89]]   | c, a, c, d                                                                                                |
+| [[PHY1 HW Ch13 Questions#EUP 13.79\|EUP 13.79]]                     | $U$ 對 $x^{2}$ 作圖；$f = 1.2\ \mathrm{Hz}$                                                                   |
 
 ## 老師勾選：週期與頻率
 
