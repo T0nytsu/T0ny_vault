@@ -1,11 +1,5 @@
 {
   "cssTheme": "Primary",
-  "enabledCssSnippets": [
-    "canvas-colors-fix",
-    "math-callouts",
-    "math-chalk-yellow",
-    "primary-colored-highlights"
-  ],
-  "theme": "system",
+  "theme": "moonstone",
   "showRibbon": true
 }
