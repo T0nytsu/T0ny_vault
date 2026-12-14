@@ -87,6 +87,7 @@ format: "math-notes 2.3"
 - [[LA1 HW 1.4 1.5 Questions]] and [[LA1 HW 1.4 1.5 Solutions]]
 - [[LA1 HW 1.4 Questions]] and [[LA1 HW 1.4 Solutions]]
 - [[LA1 HW 1.5 Questions]] and [[LA1 HW 1.5 Solutions]]
+- [[LA1 HW 1.6 3.2 Questions]] and [[LA1 HW 1.6 3.2 Solutions]]
 - [[LA1 HW 3.1 3.2 Questions]] and [[LA1 HW 3.1 3.2 Solutions]]
 - [[LA1 HW 4.1 10.2 Questions]] and [[LA1 HW 4.1 10.2 Solutions]]
 - [[LA1 HW 4.1 4.2 Questions]] and [[LA1 HW 4.1 4.2 Solutions]]
@@ -112,6 +113,8 @@ Fraleigh & Beauregard, _Linear Algebra_ :
 - **section 4.3**: 17, 21, 22, 28, 35, 37, 38, 39（與 FIS 4.3 同一份作業，見 LA1 HW 4.3）
 - **section 3.1**: 3, 7, 9, 10, 18, 19, 20, 21, 22, 24（與 FB 3.2 同一份作業，見 LA1 HW 3.1 3.2）
 - **section 3.2**: 7, 8, 9
+- **section 1.6**: 1, 3, 5, 11, 14, 15, 45（與 FB 3.2 第二批同一份作業，見 LA1 HW 1.6 3.2）
+- **section 3.2**（第二批）: 28
 
 Friedberg, Insel & Spence, _Linear Algebra_ :
 - **section 4.1**: 5, 6, 8
@@ -125,6 +128,7 @@ Friedberg, Insel & Spence, _Linear Algebra_ :
 ## Concepts
 
 - [[Augmented Matrix]]
+- [[Basis]]
 - [[Block Matrix]]
 - [[Classical Adjoint]]
 - [[Cofactor]]
@@ -155,6 +159,7 @@ Friedberg, Insel & Spence, _Linear Algebra_ :
 - [[Row-Echelon Form]]
 - [[Skew-Symmetric Matrix]]
 - [[Span]]
+- [[Subspace]]
 - [[Symmetric Matrix]]
 - [[Trace]]
 - [[Transpose]]
