@@ -1,4 +1,4 @@
-# CAL1 Final Exam｜期末考模擬題庫
+
 
 **Part A — Chapter 4 Integrals**
 
