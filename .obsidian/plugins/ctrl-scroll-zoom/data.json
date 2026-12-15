@@ -8,9 +8,5 @@
   "passThroughViews": true,
   "zoomFigures": true,
   "showStatusBar": true,
-<<<<<<< HEAD
-  "zoomFactor": 0.9057
-=======
-  "zoomFactor": 1.1537
->>>>>>> origin/main
+  "zoomFactor": 0.9065
 }
