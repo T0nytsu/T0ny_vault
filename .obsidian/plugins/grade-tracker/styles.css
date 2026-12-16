@@ -681,11 +681,13 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  /* Keep common scores aligned, and let longer bonus values stay on one line. */
+  --gt-score-column: minmax(4.5em, max-content);
 }
 
 .gt-slider {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(120px, 2fr) 52px;
+  grid-template-columns: minmax(0, 1fr) minmax(120px, 2fr) var(--gt-score-column);
   align-items: center;
   gap: 12px;
 }
@@ -703,11 +705,14 @@
 
 .gt-slider input[type="range"] {
   width: 100%;
+  min-width: 0;
+  margin-inline: 0;
 }
 
 .gt-slider-val {
   color: var(--text-normal);
   text-align: right;
+  white-space: nowrap;
 }
 
 .gt-target {
@@ -1023,7 +1028,7 @@
   }
 
   .gt-slider {
-    grid-template-columns: minmax(0, 1fr) 52px;
+    grid-template-columns: minmax(0, 1fr) var(--gt-score-column);
   }
 
   .gt-slider input[type="range"] {
