@@ -3,8 +3,8 @@
   "minZoom": 0.5,
   "maxZoom": 4,
   "step": 0.2,
-  "zoom": 0.8561119539235088,
-  "indicatorMode": "auto",
+  "zoom": 0.7377401554948131,
+  "indicatorMode": "hidden",
   "zoomFigures": true,
   "indicatorPosition": "bottom-right"
 }
