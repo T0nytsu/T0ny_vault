@@ -725,19 +725,7 @@ DONE
 
 **看得到輸出，不代表函式有回傳值**：`print()` 只把文字顯示出來；`return` 才能把資料交給呼叫者繼續計算。
 
-> [!example] 範例：可獨立執行：相同計算、不同介面
-> ```python
-> def show_hours(minutes):
->     print(minutes / 60)
->
-> def hours(minutes):
->     return minutes / 60
->
-> x = show_hours(30)
-> y = hours(30)
-> print("x =", x)
-> print("y =", y)
-> ```
+   
 
 > [!solution]- 輸出
 > ```text
@@ -749,7 +737,7 @@ DONE
 
 > [!question] 動手練習
 > 把 `show_hours()` 改成能回傳數字的函式；再嘗試 `x * 2`，修正前後會有什麼差別？
-
+ BN
 > [!solution]- 答案（Claude 執行）
 > 修正前 `x` 是 None：先印出 0.5，再 `TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'`。把 `print(minutes / 60)` 改成 `return minutes / 60` 後，`print(x * 2)` 印出 `1.0`。
 
@@ -989,7 +977,7 @@ DONE
 | 50 | 進入 f()，執行 `a = 1` | 1 | 0 | 函式內 a = 1，不會改綁模組層的 a；每次呼叫都可能有自己的局部名稱綁定。 |
 | 51 | f() 內的 `print(a)` | 1 | 0 | 印出 1；不是沿著呼叫堆疊搜尋變數。函式中的同名局部變數，會使全域同名變數被遮蔽。 |
 | 52 | f() 結束，回到模組層的 `print(a)` | f() 已結束；不再執行此框架 | 0 | 印出 0。這表示執行位置改變，不是局部變數被複製到全域。 |
-
+                
 將「目前執行位置」和「變數在哪裡」分開觀察。投影片的 Function_1 與 Global 方框可以幫助追蹤執行中的狀態，但這個圖**不代表 Python 會沿呼叫堆疊查找所有名稱**：舊圖的「往回找變數」只是示意，不應當作 Python 通用的動態查找規則。Call Frame 協助理解函式執行；變數查找仍遵守作用域規則。**返回位置與變數的作用域是兩個不同概念。**
 
 > [!note] 單元 05 統整：呼叫順序與名稱查找是兩個問題
