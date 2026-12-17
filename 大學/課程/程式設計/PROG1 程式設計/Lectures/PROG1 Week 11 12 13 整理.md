@@ -599,16 +599,16 @@ a = [1809, 1854, 1860, 1891, 1925]
 
 **Generator Expression（生成器運算式）。** 上一個範例的 `str(i) for i in numbers` 沒有方括號。Python 中許多函數都可以搭配 Generator Expression，因為這些函數可以接收 Iterable（可迭代物件）。投影片第 30 頁的對照表（`numbers` 是 `[1, 2, 3, 4]`，投影片沒寫出這一行，由執行結果推得）：
 
-| 程式 | 執行結果 | 功能 |
-| --- | --- | --- |
-| `list(i**2 for i in numbers)` | `[1, 4, 9, 16]` | 建立 List |
-| `tuple(i**2 for i in numbers)` | `(1, 4, 9, 16)` | 建立 Tuple |
-| `set(i**2 for i in numbers)` | `{1, 4, 9, 16}` | 建立 Set |
-| `sum(i**2 for i in numbers)` | `30` | 加總 |
-| `max(i**2 for i in numbers)` | `16` | 最大值 |
-| `min(i**2 for i in numbers)` | `1` | 最小值 |
-| `sorted(i**2 for i in numbers)` | `[1, 4, 9, 16]` | 排序 |
-| `'-'.join(str(i**2) for i in numbers)` | `'1-4-9-16'` | 連接字串 |
+| 程式                                     | 執行結果            | 功能       |
+| -------------------------------------- | --------------- | -------- |
+| `list(i**2 for i in numbers)`          | `[1, 4, 9, 16]` | 建立 List  |
+| `tuple(i**2 for i in numbers)`         | `(1, 4, 9, 16)` | 建立 Tuple |
+| `set(i**2 for i in numbers)`           | `{1, 4, 9, 16}` | 建立 Set   |
+| `sum(i**2 for i in numbers)`           | `30`            | 加總       |
+| `max(i**2 for i in numbers)`           | `16`            | 最大值      |
+| `min(i**2 for i in numbers)`           | `1`             | 最小值      |
+| `sorted(i**2 for i in numbers)`        | `[1, 4, 9, 16]` | 排序       |
+| `'-'.join(str(i**2) for i in numbers)` | `'1-4-9-16'`    | 連接字串     |
 
 > [!tip] Claude 補充：Generator 只能走訪一次
 > Claude 用 `numbers = [1, 2, 3, 4]` 執行整張表，結果都相同，只有 `set(...)` 印出 `{16, 1, 4, 9}`：Set 沒有順序，印出來的順序不保證（[[#3.2 建立、走訪 Set 與 membership|3.2]]），內容和 `{1, 4, 9, 16}` 是同一個集合。
