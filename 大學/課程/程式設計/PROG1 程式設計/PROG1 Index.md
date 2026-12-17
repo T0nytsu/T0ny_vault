@@ -124,12 +124,13 @@ format: "global 1.0"
 - [[PROG1 Deck 5 整理]]：W8 Deck 5 How Can a Program Process and Interpret Text?
 - [[PROG1 Week 10 整理]]：W10 Functions（函式）
 - [[PROG1 Week 11 12 13 整理]]：W11–W13 List・Array・Set（含 CS231n 的 Containers 補充與 NumPy 選讀）
+- [[PROG1 Week 14 整理]]：W14 第四章 Python 類別與物件 Classes and objects（class、self、繼承、作用域、module 與 assert）
 
 ## 小考與考試
 
 - [[PROG1 Midterm 考古題]]：兩份舊版期中考（年份不明、Fall 2021）的題目與 Python 驗證過的解答
 - [[PROG1 考前100題]]：老師的 Midterm Practice 題庫（是非 T001–T100、問答 Q001–Q040），英文題目＋摺疊的中文解答
-- [[PROG1 Final Summary]]：期末考統整（新老師的考試風格、W10–W13 課本觀念、範例卷 20 題的題型與解答）
+- [[PROG1 Final Summary]]：期末考統整（新老師的考試風格、W10–W14 課本觀念、範例卷 20 題的題型與解答）
 
 ## 心智圖
 

@@ -1,7 +1,7 @@
-%% unit-summary v1.4 · W10 Functions 投影片（PROG1 Week 10 整理）、W11–13 List・Array・Set 投影片（PROG1 Week 11 12 13 整理）、期末範例卷 Python_Review_20_Student.pdf · 2026-12-17 %%
+%% unit-summary v1.4 · W10 Functions 投影片（PROG1 Week 10 整理）、W11–13 List・Array・Set 投影片（PROG1 Week 11 12 13 整理）、W14 Python 類別與物件投影片（PROG1 Week 14 整理）、期末範例卷 Python_Review_20_Student.pdf · 2026-12-17 %%
 
 > [!info] 範圍
-> 期末考統整（新老師的卷子叫 **Midterm II**）。觀念部分照課本順序：[[PROG1 Week 10 整理|W10 Functions]]、[[PROG1 Week 11 12 13 整理|W11–13 List・Array・Set]]。範例卷有考、但課本沒有的 Class、繼承、快速排序放在後面，標「課本未涵蓋」。Part 2 把範例卷 20 題分成 10 種題型，解答都摺疊：先自己寫，再展開。所有程式與輸出都用 Python 3 跑過。
+> 期末考統整（新老師的卷子叫 **Midterm II**）。觀念部分照課本順序：[[PROG1 Week 10 整理|W10 Functions]]、[[PROG1 Week 11 12 13 整理|W11–13 List・Array・Set]]、[[PROG1 Week 14 整理|W14 Python 類別與物件]]。範例卷有考、但課本沒有的快速排序放在最後，標「課本未涵蓋」。Part 2 把範例卷 20 題分成 10 種題型，解答都摺疊：先自己寫，再展開。所有程式與輸出都用 Python 3 跑過。
 
 # 考試風格
 
@@ -24,11 +24,11 @@
 | 1 | 淺複製與物件身分 | 01–02 | W11–13 2.2、2.6 |
 | 2 | 篩選、轉換與編號 | 03–04 | W11–13 1.4、1.8 |
 | 3 | 函式介面與預設值 | 05–06 | W10-03 |
-| 4 | 實例屬性與狀態更新 | 07–08 | 未涵蓋（Class）；W10-05 局部名稱 |
+| 4 | 實例屬性與狀態更新 | 07–08 | W14 1.5、4.2；W10-03 預設值 |
 | 5 | 從紀錄取值到建立索引 | 09–10 | W11–13 2.7、2.8、4.4 |
 | 6 | 分組、重複值與獨立串列 | 11–12 | W11–13 4.5、練習 3、練習 6 |
-| 7 | 沿用方法與初始化 | 13–14 | 未涵蓋（繼承） |
-| 8 | 建構參數與方法呼叫 | 15–16 | 未涵蓋（繼承）；W10-03 預設值 |
+| 7 | 沿用方法與初始化 | 13–14 | W14 1.4、2.4、練習 C |
+| 8 | 建構參數與方法呼叫 | 15–16 | W14 練習 C、6.1；W10-03 預設值 |
 | 9 | 分割資料與遞迴返回 | 17–18 | W11–13 1.8；W10-08 |
 | 10 | 快速排序的執行順序 | 19–20 | 未涵蓋（W14–15 Sort 影片）；W10-08 |
 
@@ -266,58 +266,105 @@ for record in records:
 | `append` 寫進 if 裡 | 每個 key 只有第一筆 | 第二次以後不會 append |
 | 所有 key 指向同一個 list（`g[k] = empty`、`dict.fromkeys(keys, [])`） | 每組內容都一樣，`g["L"] is g["R"]` 是 `True` | 每個 key 要在迴圈裡各建一個 `[]`（Claude 補充） |
 
-# 課本未涵蓋：Class 與 Object
+# W14 Python 類別與物件
 
-> [!warning] 來源
-> 課表 W10–W11 是 Class & Object，但 vault 裡沒有這部分的投影片；這一節是 Claude 依 Python 語意整理的，程式都跑過。
+## 類別、實例與 self
 
-- `class Box:` 定義類別；`b = Box(12)` 建立物件，並呼叫 `__init__(self, 12)`
-- `self.n = n`：把參數存成**這個物件的屬性**，每個物件各有一份
-- 方法裡的 `n` 是參數（local），`self.n` 是屬性：名字一樣，是兩個東西
-- 方法也有預設值與 keyword argument：`def use(self, k=1)`、`b.use(k=2)`
-- `a.use()` 只改 a 的屬性，不影響 b
-- 追蹤法：一步一列，欄位是每個物件的每個屬性，加上目前方法的局部變數
+課本：[[PROG1 Week 14 整理#1.2 定義類別與建立實例|1.2]]、[[PROG1 Week 14 整理#1.3 呼叫方法：誰的速度改變|1.3]]、[[PROG1 Week 14 整理#1.5 初始化：Patient 建立時做了哪些事|1.5]]、[[PROG1 Week 14 整理#1.6 同一份 class 建立兩個病患|1.6]]
 
-> [!example] 範例：參數和屬性同名
+- 資料 → 屬性（`self.speed`），動作 → 方法（`def set_speed(self, value)`）
+- 執行 class 區塊建立類別；呼叫 `Car()` 才得到實例。`a = Car` 讓 a 指向類別本身，`a = Car()` 才是一台新的車
+- `a.set_speed(40)`：點號左邊的 a 就是 self，value 是 40（等於 `Car.set_speed(a, 40)`）
+- **`__init__` 初始化剛建立的實例**：`Patient("Joey", 10)` ⇒ self 是新實例、name 是 `"Joey"`、age 是 10，再把實例交給 p
+- 每呼叫一次 `Patient(...)` 就多一個實例；**is 檢查兩個運算式是否指向同一個物件**
+- 屬性要等寫入它的方法執行過才存在，之前讀 ⇒ `AttributeError`
+
+| 程式 | 結果 | 要記住的事 |
+| --- | --- | --- |
+| `def set_speed(value):`（忘了 self），呼叫 `a.set_speed(40)` | `TypeError: Car.set_speed() takes 1 positional argument but 2 were given` | 多出來的那個就是 a |
+| `Patient("Joey")` | `TypeError: Patient.__init__() missing 1 required positional argument: 'age'` | 參數規則和函式一樣，也能用 keyword argument |
+| `__init__` 拼成 `__int__` | 建立時 `TypeError: Patient() takes no arguments` | 前後各兩個底線 |
+| 兩次 `Patient("Joey", 10)` | `a is c`、`a == c` 都是 `False` | 資料一樣，仍是兩個物件 |
+
+## 名稱、實例與共用
+
+課本：[[PROG1 Week 14 整理#2.1 b = a：兩個名稱指向同一個病患|2.1]]、[[PROG1 Week 14 整理#2.2 重新綁定：改 b 的指向|2.2]]、[[PROG1 Week 14 整理#2.3 類別屬性：兩台車共用同一份紀錄|2.3]]、[[PROG1 Week 14 整理#2.4 實例屬性：每台車有自己的紀錄|2.4]]
+
+- `b = a`：兩個名稱指向同一物件（aliasing）；`b.age = 11` 寫入物件屬性，a 也讀到 11
+- `b = Patient("Mei", 20)`：b 改指另一個物件，之後 `b.age = ...` 和 a 無關
+- **`b = …` 綁定名稱，`b.age = …` 寫入物件屬性**：和型態無關，同 W11–13 2.2
+
+| | 類別屬性 | 實例屬性 |
+| --- | --- | --- |
+| 寫在哪裡 | class 裡、方法外面：`records = []` | 方法裡透過 self：`self.records = []` |
+| 有幾份 | 整個類別一份，所有實例共用 | 每個實例各一份 |
+| 什麼時候建立 | 執行 class 區塊時，一次 | 每次 `Car()` 進入 `__init__` |
+
+> - 讀 `a.records`：先找 a 自己的屬性，找不到才找類別
+> - `a.records.append(x)`：改的是類別那一份，所有實例都看到
+> - `a.wheels = 6`、`a.records = [...]`：在 a 身上新增自己的屬性，蓋住類別那份；b 和類別不變
+> - `Car.wheels = 3`：改類別那份，沒有自己 wheels 的實例跟著變
+> - **`a is b` 和 `a.records is b.records` 問的是兩個不同層次**
+
+## 繼承與 super
+
+課本：[[PROG1 Week 14 整理#1.4 繼承：子類別沿用父類別的方法|1.4]]、[[PROG1 Week 14 整理#練習 C：Square 沿用 Rectangle 的 area|練習 C]]、[[PROG1 Week 14 整理#6.1 員工與主管：用 super 共享基本資料|6.1]]
+
+- `class Car(BasicCar):` 括號裡是父類別；**子類別可以沿用父類別定義的行為**
+- 找方法：從子類別往父類別找（`LuxuryCar` → `Car` → `BasicCar`）；子類別自己定義同名方法 ⇒ 覆寫（override）
+- 類別屬性也這樣找：物件 → 子類別 → 父類別
+- `super().__init__(side, side)` 呼叫父類別的 `__init__`，屬性寫在這個子類別實例上；**方法定義在父類別，self 仍是呼叫它的子類別物件**
+- 子類別多的資料自己存：`super().__init__(name, emp_id)` 之後 `self.bonus = bonus`
+- 子類別不寫 `__init__` ⇒ 沿用父類別的，要給父類別要的參數
+
+| 程式 | 結果 | 要記住的事 |
+| --- | --- | --- |
+| `super().__init__(side)`（少一個） | `TypeError: Rectangle.__init__() missing 1 required positional argument: 'height'` | 建立物件時就錯，還沒走到 area() |
+| 子類別的 `__init__` 只寫 `self.side = side` | `area()` 時 `AttributeError: 'Square' object has no attribute 'width'` | 父類別的屬性沒有建立 |
+| `super().__init__(self, side, side)` | `TypeError: Rectangle.__init__() takes 3 positional arguments but 4 were given` | `super()` 已經帶著 self |
+| `Rectangle.__init__(self, side, side)` | 可以 | 用類別名稱呼叫時才要自己傳 self（Claude 補充） |
+| 在子類別裡寫 `Cursor.stride = 2` | 父類別也變成 2 | 改的是父類別那份 |
+| 用 `Point(3, 3)` 測試 | 看不出 x、y 寫反 | 檢查時用不相等的參數 |
+
+## 方法與作用域
+
+課本：[[PROG1 Week 14 整理#4.1 三個問題檢查一個方法呼叫|4.1]]、[[PROG1 Week 14 整理#4.2 speed 與 self.speed|4.2]]、[[PROG1 Week 14 整理#4.3 UnboundLocalError：函式內的 total 讀不到|4.3]]
+
+- 一個方法呼叫問三件事：誰收到呼叫（self 是誰）？在哪裡找到方法（自己或父類別）？對外發生什麼事（回傳值，或改狀態、隱含回傳 None）？
+- 方法裡的 `speed` 是區域參數，`self.speed` 是實例屬性：**同一個拼字可以出現在不同位置，讀有點號的名稱時要先找物件**
+- 函式裡 `total = total + 1` ⇒ `UnboundLocalError`；修法：參數＋return，或 `global total`
+- `self.km += step` 寫的是物件屬性，沒有這個錯誤；寫成 `km += step` 就有
+- 追蹤法：一步一列，欄位是每個物件的屬性，加上方法裡的區域變數與外面的變數
+
+> [!example] 範例：speed 與 self.speed
 > ```python
-> class Counter:
->     def __init__(self, start=0):
->         self.count = start
->     def add(self, count):
->         count += 1
->         self.count += count
->         return count
-> c, d = Counter(), Counter(10)
-> print(c.add(2), d.add(0))
-> print(c.count, d.count)
+> speed = 100
+>
+> class Car:
+>     def set_speed(self, speed):
+>         self.speed = speed
+>         speed = 0
+>         print(speed, self.speed)
+>
+> car = Car()
+> car.set_speed(40)
+> print(speed, car.speed)
 > ```
 
 > [!solution]- 輸出
 > ```text
-> 3 1
-> 3 11
+> 0 40
+> 100 40
 > ```
-> `c.add(2)`：局部 count 2 → 3，`c.count` 0 + 3 = 3。`d.add(0)`：局部 count 0 → 1，`d.count` 10 + 1 = 11。
+> 模組層的 speed 一直是 100；參數 speed 40 → 0，呼叫結束就不見；`car.speed` 是 40，呼叫結束後還在。
 
-# 課本未涵蓋：繼承
+## Module 與 assert
 
-> [!warning] 來源
-> 同上，Claude 依 Python 語意整理。
+課本：[[PROG1 Week 14 整理#4.4 Module：把函式放進另一個檔案|4.4]]、[[PROG1 Week 14 整理#5.2 怎麼知道車程計算是對的|5.2]]、[[PROG1 Week 14 整理#5.3 assert：檢查結果與型別|5.3]]
 
-- `class Fast(Cursor):` Fast 是子類別；沒寫的方法（包括 `__init__`）沿用父類別的
-- class attribute：寫在 class 裡、方法外面（`stride = 1`），所有物件共用
-- `self.stride` 的查找順序：物件 → 子類別 → 父類別
-- 子類別寫 `stride = 2` 只蓋過子類別的；`Cursor.stride` 仍是 1
-- `q.stride = 5` 是在物件 q 上新增屬性，類別的值不變
-- 子類別有自己的 `__init__` 時，用 `super().__init__(...)` 把**父類別要的參數**交給父類別保存；換算在子類別做：中心 c、半徑 r → 起點 `c - r`、終點 `c + r`；單價、件數 → 每包價格 `unit * size`
-
-| 程式 | 結果 | 要記住的事 |
-| --- | --- | --- |
-| 子類別的 `__init__` 沒呼叫 `super().__init__` | `AttributeError: 'Centered' object has no attribute 'stop'` | 父類別的屬性沒有建立 |
-| `super().__init__(self, c - r, c + r)` | `TypeError: Interval.__init__() takes 3 positional arguments but 4 were given` | `super()` 已經帶著 self，不要再傳 |
-| `Interval.__init__(self, c - r, c + r)` | 可以 | 用類別名稱呼叫時才要自己傳 self |
-| 在子類別裡寫 `Cursor.stride = 2` | 父類別也變成 2 | 改的是父類別的共用值 |
-| 用 `Point(3, 3)` 測試 | 看不出 x、y 寫反 | 檢查時用不相等的參數 |
+- `from travel_math import distance_km`；`if __name__ == "__main__":` 底下的程式只在直接執行那個檔案時跑，被 import 時不跑
+- `assert 條件`：不成立 ⇒ `AssertionError`；**`12 == 12.0` 為 True，回傳型別需要獨立檢查**（`type(actual) is float`）
+- 測四種情況：正常、邊界（0 分鐘）、輸入錯誤（`ValueError`）、型別錯誤（`TypeError`）
 
 # 課本未涵蓋：分割與快速排序
 
@@ -447,7 +494,7 @@ for record in records:
 
 ## 5 參數 vs. 屬性
 
-做法：畫表，一步一列，欄位是每個物件的屬性＋方法裡的局部變數＋外面的變數。
+做法：畫表，一步一列，欄位是每個物件的屬性＋方法裡的局部變數＋外面的變數。課本：[[PROG1 Week 14 整理#4.2 speed 與 self.speed|W14 4.2]]、[[PROG1 Week 14 整理#練習 B：里程表與 alias|練習 B]]。
 
 > [!warning] 陷阱
 > - 方法裡改參數 `n` 不會改到外面的 `n`，也不會改到 `self.n`
@@ -511,7 +558,7 @@ for record in records:
 
 ## 8 繼承
 
-做法：先寫出父類別每個參數的意義，再決定子類別要交什麼給 `super().__init__`。
+做法：先寫出父類別每個參數的意義，再決定子類別要交什麼給 `super().__init__`。課本：[[PROG1 Week 14 整理#練習 C：Square 沿用 Rectangle 的 area|W14 練習 C]]、[[PROG1 Week 14 整理#6.1 員工與主管：用 super 共享基本資料|6.1]]，類別屬性見 [[PROG1 Week 14 整理#2.4 實例屬性：每台車有自己的紀錄|2.4]]。
 
 > [!warning] 陷阱
 > - 13 的 Expected output 有 `Cursor.stride`：用 `Cursor.stride = 2` 會印 `6 2`，所以要在 Fast 裡寫 `stride = 2`
