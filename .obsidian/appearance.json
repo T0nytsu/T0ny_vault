@@ -1,6 +1,6 @@
 {
   "cssTheme": "Primary",
-  "theme": "obsidian",
+  "theme": "moonstone",
   "showRibbon": true,
   "enabledCssSnippets": [
     "canvas-colors-fix",
