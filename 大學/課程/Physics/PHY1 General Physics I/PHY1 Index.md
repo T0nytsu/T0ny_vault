@@ -20,6 +20,7 @@ created: 2026-10-05
 | 作業＋小考 | 20% | `quiz + manual` | 目前沒有作業，先只算小考 |
 | 期中考   | 35% | `exam: Midterm` |              |
 | 期末考   | 35% | `exam: Final`   |              |
+| Bonus | 10% | manual          |              |
 
 ## 成績
 
