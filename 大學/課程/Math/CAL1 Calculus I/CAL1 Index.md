@@ -37,6 +37,7 @@ done:
   - "Homework（作業）"
   - "Quiz（小考）"
   - "Bonus（紅利）"
+final: 93
 ```
 
 ## 成績紀錄
