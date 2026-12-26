@@ -33,6 +33,10 @@ format: math-notes 2.3
 ## 成績
 
 ```grades
+done:
+  - "Homework（作業）"
+  - "Quiz（小考）"
+  - "Bonus（紅利）"
 ```
 
 ## 成績紀錄
