@@ -568,8 +568,10 @@
   font-size: var(--font-ui-smaller);
 }
 
-.gt-record-add {
-  align-self: flex-start;
+.gt-record-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: 6px;
 }
 
