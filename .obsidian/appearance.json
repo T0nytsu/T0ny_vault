@@ -7,5 +7,6 @@
     "math-callouts",
     "math-chalk-yellow",
     "primary-colored-highlights"
-  ]
+  ],
+  "autoFullScreen": true
 }
