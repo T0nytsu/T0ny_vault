@@ -46,8 +46,7 @@
   padding: 14px;
 }
 
-.gt-header,
-.gt-overview-head {
+.gt-header {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -55,9 +54,10 @@
 }
 
 .gt-overview-head {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 8px;
 }
 
 .gt-title {
@@ -72,15 +72,9 @@
   line-height: 1.3;
 }
 
-.gt-sub,
-.gt-muted {
+.gt-sub {
   color: var(--text-muted);
   font-size: var(--font-ui-smaller);
-}
-
-.gt-strong {
-  color: var(--text-normal);
-  font-weight: var(--font-semibold);
 }
 
 .gt-code {
@@ -125,33 +119,7 @@
   font-size: var(--font-ui-small);
 }
 
-/* ---------- pills, chips, badges ---------- */
-
-.gt-pill {
-  padding: 3px 11px;
-  border-radius: 999px;
-  background: var(--background-modifier-hover);
-  color: var(--text-muted);
-  font-size: var(--font-ui-smaller);
-  font-weight: var(--font-semibold);
-  white-space: nowrap;
-}
-
-.gt-pill.is-safe,
-.gt-pill.is-passed {
-  background: color-mix(in srgb, var(--color-green) 15%, transparent);
-  color: var(--color-green);
-}
-
-.gt-pill.is-warn {
-  background: color-mix(in srgb, var(--color-orange) 16%, transparent);
-  color: var(--color-orange);
-}
-
-.gt-pill.is-danger {
-  background: color-mix(in srgb, var(--color-red) 15%, transparent);
-  color: var(--color-red);
-}
+/* ---------- chips, badges ---------- */
 
 .gt-chip {
   padding: 1px 8px;
@@ -881,101 +849,67 @@
 .gt-overview {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 8px;
 }
 
-.gt-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 12px;
-}
-
-.gt-card {
+.gt-rows {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 14px;
+  overflow: hidden;
   border: 1px solid var(--background-modifier-border);
   border-radius: var(--gt-radius);
   background: var(--background-primary);
+}
+
+.gt-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(4.6em, max-content);
+  align-items: center;
+  gap: 3px 8px;
+  padding: 6px 10px;
+  font-size: var(--font-ui-small);
+  line-height: 1.35;
   cursor: pointer;
-  transition: border-color 0.15s ease;
 }
 
-.gt-card:hover {
-  border-color: var(--gt-accent);
+.gt-row + .gt-row {
+  border-top: 1px solid var(--background-modifier-border);
 }
 
-.gt-card-top {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+.gt-row:hover {
+  background: var(--background-modifier-hover);
 }
 
-.gt-card-text {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 5px;
-  min-width: 0;
-}
-
-.gt-card-title {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.gt-card-name {
-  min-width: 0;
+.gt-row-name {
+  overflow: hidden;
   color: var(--text-normal);
   font-weight: var(--font-semibold);
-  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.gt-card-scores,
-.gt-card-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 12px;
+.gt-row-code {
+  margin-right: 6px;
+  color: var(--gt-accent-text);
+  font-size: 0.85em;
 }
 
-.gt-ring {
-  flex: 0 0 64px;
-  width: 64px;
-  height: 64px;
-}
-
-.gt-ring circle {
-  fill: none;
-  stroke-width: 3.6;
-}
-
-.gt-ring-track {
-  stroke: var(--background-modifier-border);
-}
-
-.gt-ring-conf {
-  stroke: var(--gt-accent);
-}
-
-.gt-stripe-bg {
-  fill: color-mix(in srgb, var(--gt-accent) 28%, transparent);
-}
-
-.gt-stripe-fg {
-  fill: var(--gt-accent);
-}
-
-.gt-ring-text {
-  fill: var(--text-normal);
-  font-size: 9px;
+.gt-row-score {
+  color: var(--text-normal);
+  font-size: 1.1em;
   font-weight: var(--font-semibold);
+  text-align: right;
+}
+
+.gt-row-note {
+  color: var(--text-muted);
+  font-size: 0.85em;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.gt-row .gt-bar-wrap.is-mini .gt-bar {
+  height: 6px;
 }
 
 /* ---------- modal ---------- */
