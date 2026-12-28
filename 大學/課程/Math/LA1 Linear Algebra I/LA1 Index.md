@@ -22,6 +22,8 @@ format: "math-notes 2.3"
 ## 成績
 
 ```grades
+done:
+  - "平時小考"
 ```
 
 ## 成績紀錄
