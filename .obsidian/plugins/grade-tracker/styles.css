@@ -610,6 +610,80 @@
   font-size: 0.85em;
 }
 
+/* ---------- semester average ---------- */
+
+.gt-kpis.is-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.gt-avg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(3, max-content);
+  column-gap: 18px;
+  font-size: var(--font-ui-small);
+}
+
+.gt-avg-row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+  padding: 7px 4px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.gt-avg-row > :not(:first-child) {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.gt-avg-row.is-head,
+.gt-avg-edit.is-head {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.gt-avg-row.is-waiting {
+  color: var(--text-faint);
+}
+
+.gt-avg-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gt-avg-tag {
+  margin-right: 6px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.gt-avg-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.gt-avg-edit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3.6em 4.2em 3.6em;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.gt-form .gt-avg-edit input[type="text"] {
+  width: 100%;
+  min-width: 0;
+}
+
+.gt-avg-edit.is-head > :nth-child(n + 2) {
+  text-align: right;
+}
+
 /* ---------- trend ---------- */
 
 .gt-trends {
@@ -1018,7 +1092,7 @@
 /* ---------- narrow screens (phone ~360px, sidebars) ---------- */
 
 @container (max-width: 640px) {
-  .gt-kpis {
+  .gt-kpis:not(.is-three) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1031,6 +1105,18 @@
 
   .gt-kpi-value {
     font-size: 1.35em;
+  }
+
+  .gt-kpis.is-three {
+    gap: 8px;
+  }
+
+  .gt-kpis.is-three .gt-kpi {
+    padding: 10px;
+  }
+
+  .gt-avg {
+    column-gap: 12px;
   }
 
   .gt-item-row {
