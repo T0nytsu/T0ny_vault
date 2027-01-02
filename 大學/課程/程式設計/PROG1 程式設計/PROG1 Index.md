@@ -25,6 +25,7 @@ format: "global 1.0"
 ## 成績
 
 ```grades
+final: 95
 ```
 
 ## 成績紀錄

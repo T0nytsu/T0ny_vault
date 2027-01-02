@@ -16,4 +16,5 @@ format: "global 1.0"
 ## 成績
 
 ```grades
+final: 100
 ```
